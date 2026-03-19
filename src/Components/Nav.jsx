@@ -15,11 +15,9 @@ function Nav() {
             {/* Logo */}
             <div className="flex items-center">
               <Link to="/">
-                <img src="/assets/logo.svg" alt="Logo" />
+                <img src="/assets/newlogo.jpeg" alt="Logo" className="h-[75px]" />
               </Link>
             </div>
-
-            {/* Desktop Menu */}
             <ul className="hidden lg:flex items-center gap-[45px] font-medium">
               <li>
                 <Link to="/" className="hover:text-[#1D2453] text-[18px]">
